@@ -1,0 +1,80 @@
+/* ========================= */
+/* GENERAL STYLING */
+/* ========================= */
+
+body {
+    background-color: #f5f9ff;
+    font-family: Arial, sans-serif;
+}
+
+/* ========================= */
+/* HERO SECTION */
+/* ========================= */
+
+.hero-section {
+    height: 90vh;
+
+    background: linear-gradient(
+            rgba(0, 0, 50, 0.7),
+            rgba(0, 0, 80, 0.7)
+    ),
+    url('https://images.unsplash.com/photo-1518002171953-a080ee817e1f');
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* ========================= */
+/* PRODUCT CARDS */
+/* ========================= */
+
+.card img {
+    height: 300px;
+    object-fit: cover;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.btn-primary {
+    background-color: #0047ab;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #002f6c;
+}
+/* ========================= */
+/* LOGIN PAGE */
+/* ========================= */
+
+.login-section {
+    min-height: 100vh;
+    background-color: #f5f9ff;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+/* ========================= */
+/* CATALOG HEADER */
+/* ========================= */
+
+.catalog-header {
+    background: linear-gradient(
+            rgba(0, 0, 80, 0.8),
+            rgba(0, 0, 120, 0.8)
+    );
+
+    padding: 80px 0;
+}
+/* ========================= */
+/* CART PAGE */
+/* ========================= */
+
+.cart-image {
+    height: 100%;
+    object-fit: cover;
+}
