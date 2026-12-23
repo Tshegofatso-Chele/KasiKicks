@@ -62,6 +62,8 @@ $order_query = "INSERT INTO orders(user_id, total_price)
 if(mysqli_query($conn, $order_query)) {
 
     $order_id = mysqli_insert_id($conn);
+    header("Location: payment.php?order_id=$order_id");
+    exit();
 
     /* SAVE ORDER ITEMS */
 
